@@ -196,6 +196,218 @@ article_details=[
 for slug,(cat,title,img,alt,parts) in zip(['cash-flow','bookkeeping','tax-readiness'],article_details):
  article=f'''<div class="article-hero"><div class="shell"><div class="article-head"><span class="eyebrow">{cat} Insights · Editorial Preview</span><h1>{title}</h1><p class="lead">A few practical ideas to help you feel more organised and informed.</p></div><div class="article-figure">{image(img,alt)}</div></div></div><section class="section"><div class="shell"><article class="article-content"><p>Good financial routines rarely need to be complicated. Consistency, clarity and a willingness to ask questions go a long way.</p>{''.join(f'<h2>{h}</h2><p>{p}</p>' for h,p in parts)}<div class="note">This article is illustrative general information for client review, not financial, accounting or tax advice. Individual circumstances and current regulations should be considered with a qualified professional.</div><a href="../insights.html" class="text-link article-back">{arrow} Back To All Insights</a></article></div></section>{cta('../')}'''
  (root/'insights'/f'{slug}.html').write_text(doc(f'{title} | Trendy Tax Solutions',f'Practical ideas about {cat.lower()} from Trendy Tax Solutions.',article,'insights.html','../'),encoding='utf-8')
-privacy='''<section class="section page-start"><div class="shell privacy-copy"><h1 class="sr-only">Privacy Information</h1><h2>Privacy Policy Pending Client Approval</h2><p>The final privacy policy has not yet been supplied or approved by Trendy Tax Solutions. This page is a design-stage notice, not a substitute for a complete Australian privacy policy.</p><h2>How This Preview Works</h2><p>There are no login accounts, customer dashboards or databases in this preview. Enquiry and newsletter forms create an email draft in your email application; they do not store or submit your data to this website.</p><p>Some pages display images hosted by Unsplash and Google Fonts. Those third-party providers may receive standard browser requests when their content loads.</p><h2>Questions</h2><p>Contact Trendy Tax Solutions at <a class="text-link" href="mailto:info@trendytaxsolutions.com.au">info@trendytaxsolutions.com.au</a>.</p></div></section>'''
-(root/'privacy.html').write_text(doc('Privacy Information | Trendy Tax Solutions','Privacy information for the Trendy Tax Solutions design preview.',privacy,'',''),encoding='utf-8')
+privacy='''<section class="section page-start"><div class="shell privacy-copy">
+<h1 style="font-size:22px;margin:28px 0 17px">PRIVACY POLICY</h1>
+<p>TRENDY TAX SOLUTIONS</p>
+<p>Handy Accounting Solutions Pty Ltd, as trustee for Trendy Tax Solutions  |  ABN 15 419 170 637</p>
+<p>Effective date: 15 November 2026    •    Last updated: 15 November 2026</p>
+<h2>1. Introduction</h2>
+<p>Trendy Tax Solutions is committed to protecting the privacy, confidentiality and security of personal information entrusted to us.</p>
+<p>We recognise that, as a provider of taxation, accounting, bookkeeping and business advisory services, we may be entrusted with highly confidential personal, financial and commercial information. We regard the responsible management of this information as an essential component of our professional obligations and our relationship with clients.</p>
+<p>This Privacy Policy explains how we collect, hold, use, disclose, protect and manage personal information in the course of conducting our business and providing professional services.</p>
+<p>For the purposes of this Privacy Policy, “Trendy Tax Solutions”, “we”, “us” and “our” refer to Handy Accounting Solutions Pty Ltd in its capacity as trustee for Trendy Tax Solutions, trading as Trendy Tax Solutions, ABN 15 419 170 637.</p>
+<p>We handle personal information in accordance with applicable Australian laws and professional obligations, including, where applicable:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>The Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs);</li>
+<li>The Tax Agent Services Act 2009 (Cth) and the Code of Professional Conduct administered by the Tax Practitioners Board;</li>
+<li>Applicable laws governing tax file numbers and taxation information;</li>
+<li>The Spam Act 2003 (Cth); and</li>
+<li>Applicable professional and ethical obligations concerning confidentiality and information security.</li>
+</ul>
+<p>This Privacy Policy applies to information obtained through our website, professional engagements, business operations and communications with clients, prospective clients and other individuals.</p>
+<p>It should be read together with any relevant engagement letter, client consent, collection notice or other contractual documentation.</p>
+<h2>2. Personal Information We Collect</h2>
+<p>The nature and extent of personal information we collect will depend on our relationship with you and the services being provided. We may collect and hold the following categories of information:</p>
+<h3>Personal and contact information</h3>
+<p>Your name, date of birth, residential or postal address, email address, telephone number, occupation, marital status and other information reasonably necessary to identify or communicate with you.</p>
+<h3>Identification and regulatory information</h3>
+<p>Tax file numbers, Australian Business Numbers, identification documents, company and trust details, director identification information and other information required for identity verification and regulatory compliance.</p>
+<h3>Taxation and financial information</h3>
+<p>Tax returns, income and expenditure records, financial statements, bank account details, assets and liabilities, investment information, loan details, superannuation information, taxation correspondence and other records relevant to your financial affairs.</p>
+<h3>Business and commercial information</h3>
+<p>Business ownership and structure, accounting records, operational information, financial performance, budgets, cash flow forecasts, business plans, supplier and customer information and other commercially sensitive information.</p>
+<h3>Employment and payroll information</h3>
+<p>Employment history, remuneration, payroll details, superannuation contributions, leave entitlements, employee records and other employment-related information required to provide payroll, bookkeeping or taxation services.</p>
+<h3>Sensitive information</h3>
+<p>Where reasonably necessary for a particular engagement and permitted by law, we may collect sensitive information, including health information relevant to taxation concessions, deductions or other professional advice.</p>
+<h3>Digital and website information</h3>
+<p>Information submitted through our website, online forms, client portals and electronic communications, together with technical information such as IP addresses, browser information and website usage data where collected through our systems.</p>
+<p>We only collect personal information that is reasonably necessary for our business functions, professional engagements or compliance obligations, or where collection is otherwise permitted or required by law.</p>
+<h2>3. How We Collect Personal Information</h2>
+<p>We generally collect personal information directly from you or your authorised representatives. Information may be collected through:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>Client onboarding forms, engagement letters and identification procedures;</li>
+<li>Meetings, telephone conversations, emails and other correspondence;</li>
+<li>Documents, financial records and information supplied by you;</li>
+<li>Accounting, taxation, bookkeeping and payroll systems;</li>
+<li>Our website, contact forms and client communication platforms;</li>
+<li>Government agencies, including the Australian Taxation Office (ATO) and the Australian Securities and Investments Commission (ASIC);</li>
+<li>Banks, financial institutions, employers and superannuation funds;</li>
+<li>Lawyers, financial advisers, mortgage brokers and other professional advisers; and</li>
+<li>Publicly available registers and other lawful third-party sources.</li>
+</ul>
+<p>Where we obtain information from third parties, we do so where authorised, reasonably necessary for the provision of services or otherwise permitted by law.</p>
+<p>If you provide personal information relating to another individual, such as an employee, spouse, dependant, business partner or beneficiary, you should ensure that you are authorised to provide that information and, where appropriate, make that individual aware of this Privacy Policy.</p>
+<h2>4. Purpose of Collection, Use and Disclosure</h2>
+<p>We collect, hold, use and disclose personal information for purposes reasonably connected with our professional services and business activities. These purposes may include:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>Preparing, reviewing and lodging income tax returns, Business Activity Statements, Instalment Activity Statements and other taxation documents;</li>
+<li>Providing taxation advice, tax planning and compliance services;</li>
+<li>Preparing financial statements, management accounts and financial reports;</li>
+<li>Providing bookkeeping, payroll and superannuation administration services;</li>
+<li>Assisting with business establishment, restructuring and advisory matters;</li>
+<li>Providing budgeting, cash flow forecasting, business planning and virtual CFO services;</li>
+<li>Assisting with self-managed superannuation fund accounting and administration;</li>
+<li>Liaising with government agencies, financial institutions and other authorised third parties;</li>
+<li>Verifying client identities and satisfying statutory, professional and regulatory obligations;</li>
+<li>Administering client engagements, invoicing, billing and debt collection;</li>
+<li>Managing professional risks, quality assurance and internal business operations;</li>
+<li>Responding to enquiries, complaints and service requests; and</li>
+<li>Providing business communications and relevant service updates where permitted by law.</li>
+</ul>
+<p>We may also use information for another purpose where you have given the required consent or where that use is otherwise authorised or required by law.</p>
+<p>Where information is required for a particular service or legal obligation, failure to provide it may affect our ability to accept an engagement, complete work or provide accurate professional advice.</p>
+<h2>5. Anonymity and Pseudonymity</h2>
+<p>Where lawful and practicable, individuals may interact with us anonymously or by using a pseudonym, particularly when making general enquiries.</p>
+<p>However, due to the nature of taxation and accounting services, we will generally require accurate identification and personal information before accepting or performing a professional engagement.</p>
+<p>We may be unable to provide certain services without obtaining and verifying the information required by law or applicable professional standards.</p>
+<h2>6. Disclosure of Personal Information</h2>
+<p>We respect the confidential nature of information obtained in the course of our professional engagements.</p>
+<p>We do not sell or rent client personal information to third parties for their independent marketing purposes.</p>
+<p>Subject to applicable legal obligations, client authorisations and confidentiality requirements, we may disclose personal information to:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>The ATO, ASIC and other government or regulatory authorities;</li>
+<li>External accountants, auditors, lawyers and other professional advisers;</li>
+<li>Financial institutions and superannuation funds;</li>
+<li>Accounting, taxation, payroll and practice management software providers;</li>
+<li>Information technology, cloud storage, hosting and document management providers;</li>
+<li>Authorised employees, contractors and outsourced service providers;</li>
+<li>Professional indemnity insurers and professional advisers assisting with claims or disputes;</li>
+<li>Debt collection agencies and legal representatives where reasonably necessary and legally permitted to recover outstanding fees; and</li>
+<li>Other parties where you have authorised the disclosure or where disclosure is required or permitted by law.</li>
+</ul>
+<p>Disclosure of information relating to a client’s affairs is also subject to the confidentiality requirements of the Tax Agent Services Act 2009 (Cth).</p>
+<p>Where client permission is required before disclosure to a third party, we will obtain that permission through an appropriate process, which may include our engagement letters or separate client authorisations.</p>
+<p>We will not treat acceptance of this Privacy Policy alone as a substitute for any specific client permission required under applicable professional obligations.</p>
+<h2>7. Outsourcing and Overseas Disclosure</h2>
+<p>To support the efficient delivery of professional services, Trendy Tax Solutions may engage external service providers and outsourced personnel located in Australia and overseas.</p>
+<p>Our overseas outsourcing arrangements may include service providers and personnel located in Sri Lanka and Nepal.</p>
+<p>These arrangements may involve assistance with:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>Accounting and financial statement preparation;</li>
+<li>Bookkeeping and transaction processing;</li>
+<li>Taxation workpaper preparation and administrative support;</li>
+<li>Payroll processing and reconciliation;</li>
+<li>Financial reporting and related accounting tasks; and</li>
+<li>Other administrative and professional support functions.</li>
+</ul>
+<p>Depending on the nature of the engagement, authorised overseas service providers may need access to personal, taxation, financial or business information relevant to the work they perform.</p>
+<p>We take reasonable steps to ensure that outsourced service providers are subject to appropriate confidentiality, information security and data protection requirements. These may include contractual confidentiality obligations, restricted system access, access controls and oversight appropriate to the services performed.</p>
+<p>We retain responsibility for the professional services provided under our engagement with clients, subject to the terms of that engagement and applicable law.</p>
+<p>Before disclosing information relating to a client’s affairs to an overseas service provider, we will obtain the client’s permission where required by the Code of Professional Conduct under the Tax Agent Services Act 2009 (Cth).</p>
+<p>We may also use third-party cloud software, accounting systems and information technology providers that store, process or permit access to personal information outside Australia.</p>
+<p>The locations of overseas processing or storage associated with those technology providers may vary depending on the systems and services used.</p>
+<p>Where practicable, we will identify relevant overseas countries in this Privacy Policy or associated privacy notices and update this information where necessary.</p>
+<p>We take reasonable steps to comply with applicable cross-border disclosure requirements under the Australian Privacy Principles, including APP 8 where applicable.</p>
+<p>Individuals should be aware that privacy laws and protections in overseas jurisdictions may differ from those in Australia.</p>
+<h2>8. Tax File Numbers and Government Identifiers</h2>
+<p>We recognise the particularly confidential nature of tax file numbers (TFNs) and other government-related identifiers.</p>
+<p>We collect, use, store and disclose TFNs only where authorised by applicable law and for purposes connected with taxation, superannuation or other permitted activities.</p>
+<p>We take reasonable steps to protect TFN information from misuse, interference, loss and unauthorised access, modification or disclosure.</p>
+<p>We do not use TFNs as general client identification numbers or disclose them for unrelated marketing purposes.</p>
+<p>Other government-related identifiers are handled in accordance with applicable laws and privacy requirements.</p>
+<h2>9. Security and Storage of Personal Information</h2>
+<p>We take reasonable steps to protect personal information held by Trendy Tax Solutions against misuse, interference, loss and unauthorised access, modification or disclosure.</p>
+<p>Depending on the nature of the information and systems involved, our security arrangements may include:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>Secure electronic recordkeeping and document management systems;</li>
+<li>Password protection, user authentication and access restrictions;</li>
+<li>Limiting access to personnel with a legitimate business need;</li>
+<li>Confidentiality requirements for employees and contractors;</li>
+<li>Appropriate safeguards for electronic communications and information transfers;</li>
+<li>Secure storage of physical records;</li>
+<li>Security controls associated with third-party software and cloud providers; and</li>
+<li>Review of information security practices and access arrangements.</li>
+</ul>
+<p>Personal information may be held in electronic files, accounting systems, secure digital platforms or physical records.</p>
+<p>While we take reasonable precautions to safeguard information, no electronic system or method of communication can be guaranteed to be completely secure.</p>
+<p>Where a data breach occurs or is suspected, we will assess and respond to the incident in accordance with applicable legal and professional obligations.</p>
+<p>Where required by the Notifiable Data Breaches scheme under the Privacy Act 1988 (Cth), we will notify affected individuals and the Office of the Australian Information Commissioner.</p>
+<h2>10. Accuracy and Quality of Information</h2>
+<p>We take reasonable steps to ensure that personal information we collect, use and disclose is accurate, complete, relevant and up to date, having regard to the purposes for which it is handled.</p>
+<p>Clients are responsible for providing accurate and complete information relevant to their taxation, accounting and financial affairs.</p>
+<p>We encourage clients to notify us promptly of changes to their personal details, business information or financial circumstances where those changes may affect the services provided.</p>
+<p>We may request additional documents or clarification where necessary to verify information or comply with professional obligations.</p>
+<h2>11. Access to and Correction of Personal Information</h2>
+<p>You may request access to personal information that we hold about you or ask us to correct information that is inaccurate, incomplete, outdated, irrelevant or misleading.</p>
+<p>Requests should be made using the contact details provided in Section 18.</p>
+<p>We may require reasonable evidence of identity before responding to a request.</p>
+<p>We will respond within a reasonable period and in accordance with applicable privacy legislation.</p>
+<p>Access or correction may be refused or limited in circumstances permitted by law, including where disclosure would unreasonably affect another individual’s privacy or where information is subject to legal restrictions.</p>
+<p>Where required, we will provide reasons for refusing a request and explain the available complaint mechanisms.</p>
+<p>We will not charge a fee for making an access request. Where permitted by law, reasonable administrative charges may apply to providing access, and we will advise you of any proposed charges beforehand.</p>
+<p>We do not charge for requests to correct personal information.</p>
+<h2>12. Retention and Disposal of Information</h2>
+<p>We retain client records and personal information for periods reasonably necessary to fulfil our professional obligations, provide services, maintain appropriate records and comply with applicable laws.</p>
+<p>Retention periods may depend on the nature of the information, services provided and relevant taxation, corporate, contractual and professional recordkeeping requirements.</p>
+<p>Certain records may be required to be retained for specified statutory periods, including records maintained under taxation and tax practitioner legislation.</p>
+<p>Where personal information is no longer required for any purpose for which it may lawfully be used or disclosed, and retention is not otherwise required, we will take reasonable steps to securely destroy or de-identify the information.</p>
+<p>Ending a professional engagement does not automatically result in the deletion of client records where legal, contractual or professional obligations require their continued retention.</p>
+<h2>13. Website, Cookies and Digital Services</h2>
+<p>When you visit our website, certain technical information may be collected automatically by our website platform or service providers. This may include:</p>
+<ul style="color:var(--ink2);padding-left:20px">
+<li>IP addresses and general device information;</li>
+<li>Browser type and operating system;</li>
+<li>Pages accessed and website navigation activity;</li>
+<li>Website referral information; and</li>
+<li>Other technical or analytical data associated with website operation.</li>
+</ul>
+<p>Our website may use cookies and similar technologies to support website functionality, security, performance measurement and user experience.</p>
+<p>Where website analytics, advertising or other tracking technologies are enabled, information may also be processed by third-party service providers in accordance with their applicable privacy arrangements.</p>
+<p>You may adjust your browser settings to restrict or disable cookies, although some website functions may be affected.</p>
+<p>Information you voluntarily submit through website contact forms or online enquiries may be used to respond to your request and communicate with you about our services.</p>
+<p>Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of websites operated by unrelated third parties.</p>
+<h2>14. Direct Marketing</h2>
+<p>From time to time, we may communicate information about our professional services, business developments, taxation updates or other matters that may be relevant to our clients or prospective clients.</p>
+<p>We will undertake direct marketing only where permitted by applicable privacy and electronic communications laws.</p>
+<p>You may request that we cease sending promotional communications at any time by contacting us or using an unsubscribe facility provided in a marketing communication.</p>
+<p>Opting out of promotional communications will not prevent us from sending necessary communications relating to an existing professional engagement, statutory obligations or the administration of services.</p>
+<p>We do not sell client contact details to unrelated third parties for their direct marketing activities.</p>
+<h2>15. Automated Processing and Technology</h2>
+<p>We may use accounting software, taxation applications, document processing systems and other digital tools to assist with the efficient delivery of our services.</p>
+<p>These systems may support data entry, calculations, reconciliation, information processing, document preparation and administrative workflows.</p>
+<p>We remain responsible for meeting applicable professional obligations when using technology in providing our services.</p>
+<p>Where applicable law requires disclosure of automated decision-making arrangements that significantly affect individuals’ rights or interests, we will provide the relevant information in this Privacy Policy or an appropriate supplementary notice.</p>
+<p>We will review our technology-related disclosures as relevant legal requirements and business practices evolve.</p>
+<h2>16. Data Breaches</h2>
+<p>Trendy Tax Solutions takes the protection of confidential information seriously.</p>
+<p>If we identify or suspect a data breach involving personal information, we will take reasonable steps to investigate, assess and contain the incident and minimise potential harm.</p>
+<p>Where the incident meets the notification requirements of applicable privacy legislation, we will notify the relevant regulator and affected individuals within the timeframes and in the manner required by law.</p>
+<p>We may also take steps to review and strengthen relevant information security procedures following an incident.</p>
+<h2>17. Privacy Complaints</h2>
+<p>If you believe that we have mishandled your personal information or breached an applicable privacy obligation, you may lodge a complaint with us.</p>
+<p>Complaints should be submitted using the contact details provided below and should include sufficient information to allow us to understand and investigate the matter.</p>
+<p>Upon receiving a privacy complaint, we will:</p>
+<ol style="color:var(--ink2);padding-left:20px">
+<li>Acknowledge and assess the complaint within a reasonable timeframe;</li>
+<li>Investigate the relevant circumstances;</li>
+<li>Seek additional information where necessary; and</li>
+<li>Communicate our findings and any proposed resolution.</li>
+</ol>
+<p>We aim to resolve privacy complaints promptly, fairly and transparently.</p>
+<p>If you are dissatisfied with our response, or we have not resolved your complaint within a reasonable period, you may be entitled to lodge a complaint with the Office of the Australian Information Commissioner (OAIC).</p>
+<p>Office of the Australian Information Commissioner<br>Website: <a class="text-link" style="display:inline;overflow-wrap:anywhere" href="https://www.oaic.gov.au/">www.oaic.gov.au</a><br>Telephone: <a class="text-link" style="display:inline;overflow-wrap:anywhere" href="tel:1300363992">1300 363 992</a></p>
+<p>The OAIC is Australia’s independent national privacy regulator.</p>
+<h2>18. Contact Details</h2>
+<p>For enquiries about this Privacy Policy, requests to access or correct personal information, or privacy-related complaints, please contact:</p>
+<p>Privacy Officer<br>Trendy Tax Solutions<br>Handy Accounting Solutions Pty Ltd, as trustee for Trendy Tax Solutions<br>ABN 15 419 170 637<br><br>Address: 162 Macquarie Street, Hobart TAS 7000, Australia<br>Telephone: <a class="text-link" style="display:inline;overflow-wrap:anywhere" href="tel:1300968554">1300 968 554</a><br>Email: <a class="text-link" style="display:inline;overflow-wrap:anywhere" href="mailto:info@trendytaxsolutions.com.au">info@trendytaxsolutions.com.au</a><br>Website: <a class="text-link" style="display:inline;overflow-wrap:anywhere" href="https://www.trendytaxsolutions.com.au/">www.trendytaxsolutions.com.au</a></p>
+<p>Please include “Privacy Enquiry” or “Privacy Complaint” in the subject line of your correspondence where applicable.</p>
+<h2>19. Changes to This Privacy Policy</h2>
+<p>We may amend this Privacy Policy from time to time to reflect changes in our business activities, information-handling practices, technology, professional obligations or applicable legislation.</p>
+<p>The updated version will be made available on our website and will identify the relevant revision date.</p>
+<p>We encourage clients and other individuals to review this Privacy Policy periodically.</p>
+<p>A current copy may also be requested using the contact details provided above.</p>
+<p>Trendy Tax Solutions  |  Professional Taxation, Accounting and Business Advisory Services<br>© 2026 Trendy Tax Solutions. All rights reserved.</p>
+</div></section>'''
+(root/'privacy.html').write_text(doc('Privacy Policy | Trendy Tax Solutions','Privacy Policy of Trendy Tax Solutions.',privacy,'',''),encoding='utf-8')
 print('Wrote',len(list(root.rglob('*.html'))),'HTML files')
