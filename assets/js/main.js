@@ -3,6 +3,15 @@ const $=(s,p=document)=>p.querySelector(s),$$=(s,p=document)=>Array.from(p.query
 const header=$('#site-header'),menu=$('.menu-toggle'),nav=$('#primary-nav');
 function closeMenu(){menu?.setAttribute('aria-expanded','false');menu?.setAttribute('aria-label','Open Navigation');nav?.classList.remove('open');document.body.classList.remove('menu-open')}
 if(menu&&nav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close Navigation':'Open Navigation');nav.classList.toggle('open',open);document.body.classList.toggle('menu-open',open)});$$('a',nav).forEach(x=>x.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});window.addEventListener('resize',()=>{if(innerWidth>1110)closeMenu()})}
+// Keep the services disclosure independent from the existing navigation.
+const serviceDisclosure=$('.service-nav-disclosure');
+if(serviceDisclosure){
+ const toggle=serviceDisclosure.querySelector('summary');
+ document.addEventListener('pointerdown',e=>{if(serviceDisclosure.open&&!serviceDisclosure.contains(e.target))serviceDisclosure.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&serviceDisclosure.open){serviceDisclosure.open=false;toggle?.focus()}});
+ nav?.addEventListener('click',e=>{if(e.target.closest('a'))serviceDisclosure.open=false});
+ menu?.addEventListener('click',()=>{if(!nav.classList.contains('open'))serviceDisclosure.open=false});
+}
 function scrolled(){header?.classList.toggle('scrolled',window.scrollY>10)}scrolled();window.addEventListener('scroll',scrolled,{passive:true});
 $$('[data-year]').forEach(x=>x.textContent=String(new Date().getFullYear()));
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.07,rootMargin:'0px 0px -10px 0px'});$$('.reveal').forEach(x=>io.observe(x))}else $$('.reveal').forEach(x=>x.classList.add('visible'));

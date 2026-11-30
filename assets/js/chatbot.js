@@ -33,17 +33,22 @@
     {
       id: 'tax', title: 'Tax & compliance', icon: 'receipt', subtitle: 'Tax returns, BAS and obligations',
       answer: 'We offer support with individual tax returns and business tax and compliance requirements. Our team can help you understand which service fits your situation.',
-      label: 'Explore tax services', href: page('services.html')
+      label: 'Explore tax services', href: page('service-tax-and-compliance.html')
     },
     {
       id: 'books', title: 'Bookkeeping & payroll', icon: 'book', subtitle: 'Keep your day-to-day on track',
       answer: 'Looking for help with bookkeeping, payroll or superannuation? These are among the services our Hobart team can discuss with you.',
-      label: 'View our services', href: page('services.html')
+      label: 'View our services', href: page('service-bookkeeping-and-payroll.html')
     },
     {
       id: 'advice', title: 'Business advisory', icon: 'briefcase', subtitle: 'Planning, cash flow and more',
       answer: 'We can discuss business advisory, budgeting, cash-flow planning and Virtual CFO support, depending on what your business needs.',
-      label: 'Discover business support', href: page('services.html')
+      label: 'Discover business support', href: page('service-business-advisory.html')
+    },
+    {
+      id: 'pricing', title: 'Pricing & fees', icon: 'receipt', subtitle: 'Packages and indicative fees',
+      answer: 'Our Pricing page lists the reference package fees, business and entity services, advisory, structures and other charges. These are indicative and must be confirmed with our team before engagement.',
+      label: 'View Pricing', href: page('pricing.html')
     },
     {
       id: 'team', title: 'Talk to our team', icon: 'message', subtitle: 'Ask a question or book a time',
@@ -76,7 +81,7 @@
       <div class="tt-chatbot__conversation" data-chat-conversation role="log" aria-live="polite" aria-relevant="additions text">
         <div class="tt-chatbot__timeline"><span>Welcome</span></div>
         <div class="tt-chatbot__bot-line"><span class="tt-chatbot__bot-avatar" aria-hidden="true">T</span><div class="tt-chatbot__bubble tt-chatbot__bubble--bot">Hello! 👋 Welcome to Trendy Tax Solutions.</div></div>
-        <div class="tt-chatbot__bot-line tt-chatbot__bot-line--continued"><span class="tt-chatbot__bot-avatar tt-chatbot__bot-avatar--empty"></span><div class="tt-chatbot__bubble tt-chatbot__bubble--bot">Ask me about our services, team, achievements or contact details.</div></div>
+        <div class="tt-chatbot__bot-line tt-chatbot__bot-line--continued"><span class="tt-chatbot__bot-avatar tt-chatbot__bot-avatar--empty"></span><div class="tt-chatbot__bubble tt-chatbot__bubble--bot">Ask me about our services, pricing, team, achievements or contact details.</div></div>
         <div class="tt-chatbot__topic-area" data-chat-topics>
           <p class="tt-chatbot__topic-heading">What can we help you with?</p>
           <div class="tt-chatbot__topics">
@@ -158,7 +163,7 @@
     bubble.textContent = text; row.append(bubble); replyArea.append(row); scrollToLatest();
     return {row,bubble};
   }
-  const allowedSources = new Set(['index.html','about.html','services.html','achievements.html','contact.html','insights.html','insights/bookkeeping.html','insights/cash-flow.html','insights/tax-readiness.html']);
+  const allowedSources = new Set(['index.html','about.html','services.html','achievements.html','contact.html','insights.html','insights/bookkeeping.html','insights/cash-flow.html','insights/tax-readiness.html','privacy.html','pricing.html','service-accounting.html','service-tax-and-compliance.html','service-business-advisory.html','service-smsf-administration.html','service-bookkeeping-and-payroll.html','service-company-secretarial.html','service-business-plans.html','service-virtual-cfo.html','service-budgeting-and-cash-flow.html','service-individual-tax-returns.html']);
   function addSources(bubble, sources) {
     if (!Array.isArray(sources)) return;
     for (const source of sources) {

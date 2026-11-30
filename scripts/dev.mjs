@@ -11,6 +11,8 @@ const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/ja
 createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost'); if(url.pathname==='/api/chat')return await handler(req,res);
+  const aliases={'/pricing':'/pricing.html','/pricing/':'/pricing.html','/privacy-policy':'/privacy.html','/privacy-policy/':'/privacy.html'};
+  if(Object.hasOwn(aliases,url.pathname)){res.writeHead(307,{'Location':aliases[url.pathname]+url.search});return res.end();}
   const file=path.resolve(dist,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
   if(!file.startsWith(dist+path.sep)||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404);return res.end('Not found');}
   const size=statSync(file).size; const type=types[path.extname(file)]||'application/octet-stream';
